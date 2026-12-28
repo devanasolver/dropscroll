@@ -25,7 +25,7 @@ One browser extension, one Android app, the same idea on both.
 
 ## Watch the launch video
 
-https://github.com/user-attachments/assets/fae9f967-a12f-4c67-9dba-cd5d5324c178
+https://github.com/user-attachments/assets/6932c03e-34d3-4a38-9d2d-e9b1ecdd321b
 
 *The 20 second launch video.*
 
