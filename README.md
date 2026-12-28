@@ -25,9 +25,11 @@ One browser extension, one Android app, the same idea on both.
 
 ## Watch the launch video
 
+<p align="center">
 https://github.com/user-attachments/assets/fae9f967-a12f-4c67-9dba-cd5d5324c178
+</p>
 
-*The 20 second launch video.*
+<p align="center"><em>The 20 second launch video.</em></p>
 
 ---
 
