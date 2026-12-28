@@ -83,12 +83,10 @@ What it counts is your own usage on your phone, and that count stays on your pho
 
 ## Get DropScroll
 
-| | |
-|---|---|
-| **Chrome** | [Chrome Web Store](https://chromewebstore.google.com/detail/begpmlcdkgmkkdnnhdfmhdcgjgnopodf) |
-| **Microsoft Edge** | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mkmjfmpfochifhlfcfeadjcggodcifhe) |
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.dropscroll.app) |
-| **Website** | [dropscroll.digital](https://dropscroll.digital) |
+- **Chrome** - [Chrome Web Store](https://chromewebstore.google.com/detail/begpmlcdkgmkkdnnhdfmhdcgjgnopodf)
+- **Microsoft Edge** - [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mkmjfmpfochifhlfcfeadjcggodcifhe)
+- **Android** - [Google Play](https://play.google.com/store/apps/details?id=com.dropscroll.app)
+- **Website** - [dropscroll.digital](https://dropscroll.digital)
 
 ---
 
